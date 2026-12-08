@@ -8,11 +8,11 @@
 ============================================================= -->
 
 <!-- Animated wave header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=180&section=header&text=Hi,%20I'm%20BENJIE%20👋&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=180&section=header&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
 
 <!-- Typing tagline -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7F5AF0&center=true&vCenter=true&width=600&lines=Automation+Enthusiast;Machine+Learning+Explorer;Full+Stack+Developer;Always+learning+something+new" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7F5AF0&center=true&vCenter=true&width=600&lines=Hi,+I'm+Benjie!;Lifelong+Learner;Machine+Learning+Explorer;Full+Stack+Developer;" alt="Typing SVG" />
 </p>
 
 <!-- Quick links -->
