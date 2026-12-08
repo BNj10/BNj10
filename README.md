@@ -1,16 +1,111 @@
-## Hi there 👋
+<!-- ============================================================
+  GitHub profile README
+  HOW TO USE:
+  1. Create a PUBLIC repo named exactly like your username (e.g. github.com/BNj10/BNj10)
+  2. Paste this file as README.md in that repo
+  3. Find & replace BENJIE with your GitHub username
+  4. Edit the text in the sections below
+============================================================= -->
 
-<!--
-**BNj10/BNj10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- Animated wave header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=180&section=header&text=Hi,%20I'm%20BENJIE%20👋&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
 
-Here are some ideas to get you started:
+<!-- Typing tagline -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7F5AF0&center=true&vCenter=true&width=600&lines=Automation+Enthusiast;Machine+Learning+Explorer;Full+Stack+Developer;Always+learning+something+new" alt="Typing SVG" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- Quick links -->
+<p align="center">
+  <a href="https://github.com/BNj10?tab=followers"><img src="https://img.shields.io/github/followers/BNj10?label=Followers&style=for-the-badge&color=7F5AF0&logo=github" /></a>
+  <img src="https://komarev.com/ghpvc/?username=BNj10&color=7F5AF0&style=for-the-badge&label=Profile+views" />
+</p>
+
+---
+
+### 🧑‍💻 About me
+
+- 🔭 Currently working on a new tool
+- 🧠 Designing a personal system, documented in my **Obsidian** vault
+- 🇵🇭 Based in the Philippines (UTC+8)
+
+---
+
+### 💡 Interests
+
+| | Area | What I'm into |
+|---|---|---|
+| ⚙️ | **Automation** | Bots, scripts and workflows that do the boring stuff for me |
+| 🤖 | **Machine Learning** | Training models and finding practical uses for AI |
+| 🌐 | **Web Development** | Building websites and web apps, front to back |
+
+---
+
+### 🛠️ Skills
+
+**Programming Languages**<br>
+<img src="https://skillicons.dev/icons?i=js,ts,py,java,dart,cs,c,cpp" />
+
+**Frontend Frameworks & Libraries**<br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,flutter,tailwind,html,css" />
+
+**Backend & Cloud Services**<br>
+<img src="https://skillicons.dev/icons?i=nodejs,dotnet,firebase,supabase" />
+
+**Databases**<br>
+<img src="https://skillicons.dev/icons?i=mysql,sqlite" />
+<img src="https://img.shields.io/badge/NoSQL-4DB33D?style=for-the-badge&logo=mongodb&logoColor=white" height="48" />
+
+**Testing Frameworks**<br>
+<img src="https://skillicons.dev/icons?i=jest" />
+<img src="https://img.shields.io/badge/React_Testing_Library-E33332?style=for-the-badge&logo=testinglibrary&logoColor=white" height="48" />
+<img src="https://img.shields.io/badge/🎭_Playwright-2EAD33?style=for-the-badge" height="48" />
+
+**Tools & Platforms**<br>
+<img src="https://skillicons.dev/icons?i=git,github,figma" />
+<img src="https://img.shields.io/badge/GitKraken-179287?style=for-the-badge&logo=gitkraken&logoColor=white" height="48" />
+
+---
+
+### 📌 Projects
+
+#### 🖐️ VSU – CS3 ATTENDANCE SYSTEM
+
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+
+#### 🌐 VISCONN
+
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![React Testing Library](https://img.shields.io/badge/React_Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Playwright](https://img.shields.io/badge/🎭_Playwright-2EAD33?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+
+#### 🚜 AGROECOM
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitKraken](https://img.shields.io/badge/GitKraken-179287?style=flat-square&logo=gitkraken&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+
+#### 🔭 Currently working on
+- **my-system** – a personal system I'm designing, documented in Obsidian
+
+---
+
+### 🐍 Contribution activity
+
+<!-- Generated by the snake workflow (.github/workflows/snake.yml) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BNj10/BNj10/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BNj10/BNj10/output/snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/BNj10/BNj10/output/snake.svg" />
+</picture>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2CB67D,100:7F5AF0&height=100&section=footer" />
